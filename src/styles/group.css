@@ -1,0 +1,83 @@
+.group-container {
+  padding: 30px;
+}
+
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #facc15, #c9a227);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.group-form {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.group-form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.group-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.premium-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.premium-table th,
+.premium-table td {
+  padding: 14px;
+  text-align: left;
+}
+
+.premium-table th {
+  background: #020617;
+  color: gold;
+}
+
+.premium-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.action {
+  margin-right: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.action.edit {
+  color: #2563eb;
+}
+
+.action.delete {
+  color: #dc2626;
+}

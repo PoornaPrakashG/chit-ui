@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Layout */
+.login-shell {
+  display: flex;
+  height: 100vh;
+}
+
+/* Brand section */
+.brand-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: gold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-content {
+  text-align: center;
+}
+
+.brand-content img {
+  width: 140px;
+}
+
+.brand-content h1 {
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+
+/* Form section */
+.form-panel {
+  flex: 1;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Glass card */
+.glass-card {
+  width: 380px;
+  padding: 32px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+.glass-card h2 {
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.glass-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+}
+
+/* Password */
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 18px;
+  border-radius: 10px;
+  background: linear-gradient(#fde68a, #facc15, #c9a227);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Misc */
+.remember {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.error {
+  background: #fee2e2;
+  padding: 8px;
+  border-radius: 8px;
+  color: #b91c1c;
+}
+
+/* Animation */
+.animate-in {
+  animation: fadeSlide 0.8s ease forwards;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-shell {
+    flex-direction: column;
+  }
+}
